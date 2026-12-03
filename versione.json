@@ -1,6 +1,6 @@
 {
-  "versionCode": 234,
-  "versionName": "13.1",
+  "versionCode": 235,
+  "versionName": "13.2",
   "apk": "https://raw.githubusercontent.com/francescopaoli98/dabimbo-aggiornamenti/main/dabimbo.apk",
-  "note": "Novità: l'assistente apre le pagine col tasto «Apri» (risposta subito) e non perde più la seconda domanda. In «Foto per il PC» le cartelle controllate: le foto nuove vanno al PC da sole."
+  "note": "Corretto: un articolo venduto dal telefono e poi tornato col reso al PC ora si può rivendere anche dal telefono."
 }
