@@ -1,6 +1,6 @@
 {
-  "versionCode": 235,
-  "versionName": "13.2",
+  "versionCode": 236,
+  "versionName": "13.5",
   "apk": "https://raw.githubusercontent.com/francescopaoli98/dabimbo-aggiornamenti/main/dabimbo.apk",
-  "note": "Corretto: un articolo venduto dal telefono e poi tornato col reso al PC ora si può rivendere anche dal telefono."
+  "note": "App più fluida: la ricerca non va più a scatti mentre scrivi, e le foto in lista pesano meno sulla memoria."
 }
