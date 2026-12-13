@@ -1,6 +1,6 @@
 {
-  "versionCode": 236,
-  "versionName": "13.5",
+  "versionCode": 237,
+  "versionName": "13.6",
   "apk": "https://raw.githubusercontent.com/francescopaoli98/dabimbo-aggiornamenti/main/dabimbo.apk",
-  "note": "App più fluida: la ricerca non va più a scatti mentre scrivi, e le foto in lista pesano meno sulla memoria."
+  "note": "Corretto: le cose fermate restano prenotate anche dopo la consegna e in tutti i giorni in cui sono uscite; il post di Facebook ricontrolla i prenotati prima del testo."
 }
