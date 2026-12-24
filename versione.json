@@ -1,6 +1,6 @@
 {
-  "versionCode": 238,
-  "versionName": "14.0",
+  "versionCode": 239,
+  "versionName": "14.1",
   "apk": "https://raw.githubusercontent.com/francescopaoli98/dabimbo-aggiornamenti/main/dabimbo.apk",
-  "note": "Novità: gli articoli con più pezzi si vendono anche a 2 o 3 alla volta (Quanti? − 2 +); «Già venduto» dice anche il giorno e come fare il reso; se un codice è letto male, scrivi quello giusto e l'app prende descrizione, prezzo e se è venduto dal programma."
+  "note": "Novità: nel testo non c'è più la parola «taglia» davanti (resta quello scritto sotto il codice); in Cose fermate, dopo «Sì, era lei» la cliente resta aperta per confermare le altre."
 }
